@@ -8,7 +8,7 @@ window.CONTENT = {
     },
     "assets": {
       "logo": "assets/logo.svg",
-      "photo": "assets/roman.webp"
+      "photo": "assets/brand/photo.jpg"
     },
     "nav": {
       "work": "Работы",
